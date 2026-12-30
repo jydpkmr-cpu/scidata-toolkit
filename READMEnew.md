@@ -15,7 +15,7 @@ A lightweight Python toolkit for scientific data analysis, experimental data val
 Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/scidata-toolkit.git
+git clone https://github.com/jydpkmr-cpu/scidata-toolkit.git
 cd scidata-toolkit
 ```
 
